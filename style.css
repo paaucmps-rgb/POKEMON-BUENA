@@ -70,3 +70,21 @@ button:hover {
     color: #e53e3e;
     font-weight: bold;
 }
+.mi-rama {
+    background-color: #f0f8ff;
+    border: 2px solid #4CAF50;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    text-align: center;
+}
+
+.mi-rama h2 {
+    color: #2E8B57;
+    margin-bottom: 10px;
+}
+
+.mi-rama p {
+    color: #333;
+}
